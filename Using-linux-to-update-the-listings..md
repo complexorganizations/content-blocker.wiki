@@ -7,5 +7,5 @@ apt-get install golang-go -y && \
 git clone https://github.com/complexorganizations/content-blocker && \
 cd content-blocker && \
 go build . && \
-./content-blocker
+./content-blocker -update -validation
 ```
