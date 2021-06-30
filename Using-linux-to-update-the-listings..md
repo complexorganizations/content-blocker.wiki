@@ -10,3 +10,11 @@ screen -S content-blocker-screen
 go build .
 ./content-blocker -update -validation
 ```
+Help i am getting the `too many open files` error.
+```
+echo "* soft nofile 51200
+* hard nofile 51200
+root soft nofile 51200
+root hard nofile 51200" >> /etc/security/limits.conf
+ulimit -n 51200
+```
