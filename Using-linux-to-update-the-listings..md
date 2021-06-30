@@ -12,6 +12,7 @@ go build .
 ```
 Help i am getting the `too many open files` error.
 ```
+sysctl -w fs.file-max=500000
 echo "* soft nofile 500000
 * hard nofile 500000
 root soft nofile 500000
