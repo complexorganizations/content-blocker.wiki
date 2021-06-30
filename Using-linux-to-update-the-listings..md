@@ -18,3 +18,11 @@ root soft nofile 51200
 root hard nofile 51200" >> /etc/security/limits.conf
 ulimit -n 51200
 ```
+Help its not validating the domains for me.
+```
+rm -r /etc/resolv.conf
+echo "nameserver 8.8.8.8
+nameserver 8.8.4.4
+nameserver 2001:4860:4860::8888
+nameserver 2001:4860:4860::8844" >>/etc/resolv.conf
+```
