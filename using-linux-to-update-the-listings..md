@@ -8,7 +8,7 @@ git clone https://github.com/complexorganizations/content-blocker
 cd content-blocker
 screen -S content-blocker-screen
 go build .
-./content-blocker -update -validation
+./content-blocker -update
 ```
 Help i am getting the `too many open files` error.
 ```
