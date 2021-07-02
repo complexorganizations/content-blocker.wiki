@@ -13,6 +13,7 @@
         tls_servername cloudflare-dns.com
         health_check 5s
     }
+    alias
     any
     errors
     loop
