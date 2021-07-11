@@ -6,7 +6,7 @@
         allow net 127.0.0.1 
         block
     }
-    hosts advertisement.hosts {
+    hosts hosts {
         fallthrough
     }
     forward . tls://1.1.1.1 tls://1.0.0.1 {
