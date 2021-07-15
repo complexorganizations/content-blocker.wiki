@@ -16,7 +16,7 @@ ulimit -n 500000
 ```
 Help its not validating the domains for me.
 ```
-rm -r /etc/resolv.conf
+rm -f /etc/resolv.conf
 echo "nameserver 8.8.8.8
 nameserver 8.8.4.4
 nameserver 2001:4860:4860::8888
