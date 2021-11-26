@@ -12,7 +12,13 @@ go build .
 ```
 Help i am getting the `too many open files` error.
 ```
-ulimit -n 500000
+echo "* soft nofile 999999
+* hard nofile 999999
+root soft nofile 999999
+root hard nofile 999999">> /etc/security/limits.conf
+```
+```
+ulimit -n 999999
 ```
 Help its not validating the domains for me.
 ```
